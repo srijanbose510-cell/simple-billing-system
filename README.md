@@ -1,2 +1,3 @@
 # simple-billing-system
-python billing system project developed during school. It handles itemized billling calculations and reciept generation, showcasing core logic and data handling
+Python CLI Billing System & Inventory Manager
+A complete command-line billing and inventory management application built in Python and SQLite. The system features a relational database structure with dedicated tables for inventory, bill headers, and line-item details. Users can interactively manage product stock, generate itemized bills with real-time subtotal and grand total calculations, and review full historical transaction logs. Designed as a school project, it demonstrates practical application of modular programming, input validation, and relational data handling.
